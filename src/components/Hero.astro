@@ -1,0 +1,40 @@
+---
+// No script needed for this simple component
+---
+<section class="relative pt-32 pb-20 lg:pt-48 lg:pb-28 overflow-hidden">
+    <!-- Background SVG Pattern -->
+    <div class="absolute inset-0 w-full h-full bg-gray-900 [mask-image:radial-gradient(ellipse_80%_50%_at_50%_-20%,rgba(255,255,255,0.7),rgba(255,255,255,0))]">
+        <div class="absolute inset-0 bg-repeat" style="background-image: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%231f2937" fill-opacity="0.4"><path d="M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z"/></g></g></svg>');"></div>
+    </div>
+
+    <!-- 
+        INSTRUCCIONES PARA VIDEO DE FONDO:
+        1. Consigue un video corto (10-15 segundos), en bucle y sin sonido (formato .mp4 o .webm).
+        2. Coloca el archivo de video en la carpeta `public/videos/`. Crea la carpeta si no existe.
+        3. Descomenta el siguiente bloque de código <video>.
+        4. Reemplaza `videos/tu-video.mp4` con la ruta a tu video.
+    -->
+    <!--
+    <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover -z-10 opacity-20">
+        <source src="/videos/tu-video.mp4" type="video/mp4">
+    </video>
+    -->
+
+    <div class="relative container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold tracking-tighter text-white leading-tight">
+            La tranquilidad que tu hogar necesita,
+            <span class="block text-orange-500">en la palma de tu mano.</span>
+        </h1>
+        <p class="mt-6 max-w-2xl mx-auto text-lg md:text-xl text-gray-300">
+            SmokeAlert es un sistema inteligente de detección de incendios y gases que te notifica en tiempo real a través de nuestra app móvil. Duerme tranquilo, nosotros vigilamos.
+        </p>
+        <div class="mt-8 flex justify-center gap-4">
+            <a href="#features" class="px-8 py-3 font-semibold text-white bg-orange-600 rounded-lg hover:bg-orange-700 transition-transform hover:scale-105">
+                Conoce más
+            </a>
+            <a href="#cta" class="px-8 py-3 font-semibold text-white bg-gray-700 rounded-lg hover:bg-gray-600 transition-transform hover:scale-105">
+                Descargar App
+            </a>
+        </div>
+    </div>
+</section>

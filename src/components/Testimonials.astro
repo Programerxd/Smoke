@@ -1,0 +1,59 @@
+---
+const testimonials = [
+    {
+        quote: "Desde que instalé SmokeAlert, duermo mucho más tranquilo. La instalación fue sorprendentemente fácil y la app es muy intuitiva. ¡Totalmente recomendado!",
+        name: "Carlos González",
+        title: "Dueño de casa",
+        avatar: `
+            <svg class="h-12 w-12 text-gray-500" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M24 20.993V24H0v-2.996A14.977 14.977 0 0112.004 15c4.904 0 9.26 2.354 11.996 5.993zM16.002 8.999a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+        `
+    },
+    {
+        quote: "Tuve una falsa alarma por humo en la cocina y la notificación fue instantánea. Pude ventilar antes de que se convirtiera en un problema. Un producto excelente.",
+        name: "Laura Jiménez",
+        title: "Madre de familia",
+        avatar: `
+            <svg class="h-12 w-12 text-gray-500" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M24 20.993V24H0v-2.996A14.977 14.977 0 0112.004 15c4.904 0 9.26 2.354 11.996 5.993zM16.002 8.999a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+        `
+    },
+    {
+        quote: "La mejor inversión para la seguridad de mi apartamento. Es un sistema robusto, confiable y a un precio muy accesible. El equipo detrás del proyecto es muy atento.",
+        name: "Martín Herrera",
+        title: "Joven profesional",
+        avatar: `
+            <svg class="h-12 w-12 text-gray-500" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M24 20.993V24H0v-2.996A14.977 14.977 0 0112.004 15c4.904 0 9.26 2.354 11.996 5.993zM16.002 8.999a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+        `
+    }
+];
+---
+
+<section id="testimonials" class="py-20 sm:py-32 bg-gray-800/50 scroll-fade-in">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+            <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">La Confianza de Nuestros Usuarios</h2>
+            <p class="mt-4 text-lg text-gray-400">Esto es lo que dicen las personas que ya protegen su hogar con SmokeAlert.</p>
+        </div>
+        <div class="mt-16 grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-3">
+            {testimonials.map(testimonial => (
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg">
+                    <p class="text-gray-300 before:content-['“'] before:mr-1 before:text-orange-500 before:text-2xl after:content-['”'] after:ml-1 after:text-orange-500 after:text-2xl">
+                        {testimonial.quote}
+                    </p>
+                    <div class="mt-6 flex items-center">
+                        <div class="flex-shrink-0" set:html={testimonial.avatar} />
+                        <div class="ml-4">
+                            <p class="text-base font-semibold text-white">{testimonial.name}</p>
+                            <p class="text-sm text-gray-400">{testimonial.title}</p>
+                        </div>
+                    </div>
+                </div>
+            ))}
+        </div>
+    </div>
+</section>
