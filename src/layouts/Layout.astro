@@ -12,7 +12,12 @@ const { title, description } = Astro.props;
 		<meta charset="UTF-8" />
 		<meta name="description" content={description} />
 		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		
+		<!-- CAMBIO: Aquí se define el favicon. Asegúrate de que tu archivo esté en /public/favicon.svg -->
+		<link rel="icon" type="image/png" href="/favicon.png" />
+		<!-- Si tu favicon es .png, usa esta línea en su lugar: -->
+		<!-- <link rel="icon" type="image/png" href="/favicon.png" /> -->
+
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
 
